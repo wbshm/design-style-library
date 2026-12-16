@@ -12,7 +12,7 @@
 
 | 风格 | 类型 | 来源 | 文档 |
 |---|---|---|---|
-| Chloe_Lai 海报提示词风格（19 张风格卡） | 照片转海报 AI 提示词 | Threads @lch1776244 公开帖 | [design.md](styles/chloe-lai-poster/design.md) |
+| Chloe_Lai 海报提示词风格（18 组风格、83 张示例图） | 照片转海报 AI 提示词 | Threads @lch1776244 公开帖 | [design.md](styles/chloe-lai-poster/design.md) |
 
 ## design.md 模板
 
