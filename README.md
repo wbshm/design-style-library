@@ -45,6 +45,21 @@ Chloe_Lai 海报提示词风格（Threads @lch1776244，2026-11-13 至 11-27，�
 </tr>
 </table>
 
+## 界面风格画廊
+
+App 界面风格（Muse 原创生成示例，2026-12-17，共 4 套）。点图或标题进入对应 design.md，看配色、字体、构图与可复用提示词；四套提示词骨架汇总见 [prompts/app-ui-prompt-pack.md](prompts/app-ui-prompt-pack.md)。
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="styles/app-ui-cream-journal/design.md"><img src="styles/app-ui-cream-journal/images/01.jpg" width="300" alt="奶油手账界面"></a><br><a href="styles/app-ui-cream-journal/design.md"><b>奶油手账界面</b></a><br>打卡 / 记录类</td>
+<td align="center" width="50%"><a href="styles/app-ui-dark-felt-data/design.md"><img src="styles/app-ui-dark-felt-data/images/01.jpg" width="300" alt="深色牌桌数据界面"></a><br><a href="styles/app-ui-dark-felt-data/design.md"><b>深色牌桌数据界面</b></a><br>训练 / 竞技类</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="styles/app-ui-swiss-grid/design.md"><img src="styles/app-ui-swiss-grid/images/01.jpg" width="300" alt="瑞士网格工具界面"></a><br><a href="styles/app-ui-swiss-grid/design.md"><b>瑞士网格工具界面</b></a><br>规划 / 效率类</td>
+<td align="center" width="50%"><img src="styles/app-ui-sticker-pop/design.md"><img src="styles/app-ui-sticker-pop/images/01.jpg" width="300" alt="多巴胺贴纸界面"></a><br><a href="styles/app-ui-sticker-pop/design.md"><b>多巴胺贴纸界面</b></a><br>聚会 / 活动类</td>
+</tr>
+</table>
+
 ## design.md 模板
 
 每个风格文档固定包含：风格名称、来源出处、适用场景、配色、字体、构图版式、关键提示词、示例图、避坑注意事项。模板见 [TEMPLATE.md](TEMPLATE.md)。
