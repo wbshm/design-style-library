@@ -5,7 +5,7 @@
 ## 结构
 
 - `styles/<风格名>/design.md` — 每个风格一份说明文档，配 `images/` 界面图/示例图
-- `prompts/` — 好用的提示词收藏
+- `prompts/` — 好用的提示词收藏：[App 界面提示词包](prompts/app-ui-prompt-pack.md)、[思维框架提示词包](prompts/thinking-frameworks.md)（事实核查/双层解释/反向拆解/最小实验 + 大决策专用的苏格拉底提问/双向钢人，2026-12-18）
 - `photos/` — 参考照片
 
 ## 风格画廊
